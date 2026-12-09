@@ -1,17 +1,17 @@
 <h1 align="center">Hi 👋, I'm Shatrudhan Kumar</h1>
-<h3 align="center">A Passionate Backend Developer from India</h3>
+<h3 align="center">A Senior Software Engineer</h3>
 
-<img align="right" alt="Backend Developer" width="400" src= "https://cdn.dribbble.com/users/926537/screenshots/4502924/python-2.gif">
+<img align="right" alt="Senior Software Engineer" width="400" src= "https://cdn.dribbble.com/users/926537/screenshots/4502924/python-2.gif">
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=shatrudhan1512&label=Profile%20views&color=0e75b6&style=flat" alt="shatrudhan1512" /> </p>
  
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=About+me!+&#129321;)](https://git.io/typing-svg)
 
-- 🔭 I’ve worked on **Several backend projects**
-- 🌱 I’m currently proficient in **JavaScript, NodeJS, MongoDB, Express**
-- 👯 I’m looking to collaborate in **more backend projects**
+- 🔭 I’ve worked on **Several Backend and Fullstack Projects**
+- 🌱 I’m currently proficient in **JavaScript, Node.js,  Express.js, React.js, MongoDB, PostgreSQL, Python**
+- 👯 I’m looking to collaborate in **more backend and fullstack projects**
 - 🤝 I’m looking for help to **enhance my skills**
-- 💬 Ask me about **Backend**
+- 💬 Ask me about **Backend and Fullstack**
 - 📫 If you want to talk to me feel free to email me at `shatrudhan1512@gmail.com`
 - 🙇‍♂️ Languages : `English` `Hindi`
 
