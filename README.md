@@ -8,7 +8,7 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=About+me!+&#129321;)](https://git.io/typing-svg)
 
 - 🔭 I’ve worked on **Several Backend and Fullstack Projects**
-- 🌱 I’m currently proficient in **JavaScript, Node.js,  Express.js, React.js, MongoDB, PostgreSQL, Python**
+- 🌱 I’m currently proficient in **JavaScript, Node.js,  Express.js, React.js, MongoDB, PostgreSQL, Python, Typescript**
 - 👯 I’m looking to collaborate in **more backend and fullstack projects**
 - 🤝 I’m looking for help to **enhance my skills**
 - 💬 Ask me about **Backend and Fullstack**
